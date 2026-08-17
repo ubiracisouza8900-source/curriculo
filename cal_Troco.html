@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calcular</title>
+</head>
+<body>
+    <h1>Calcular</h1>
+
+    <input type="number" id="compra" placeholder="Digite o Valor da Compra">
+      <input type="number" id="paga" placeholder="Seu Dinheiro">
+      <button id="calcular"> Calcular </button>
+
+      <p id="soma"></p>
+
+      <script>
+        function troco(){
+            let valor = document.getElementById("compra").value;
+            let troco = document.getElementById("paga").value;
+            let somar =  troco - valor;
+            if(valor > troco ){
+
+                document.getElementById("soma").innerHTML = "Seu troco e " +  somar ;
+            }else if(valor < troco){
+                 document.getElementById("soma").innerHTML = "Falta " + somar;
+            }else
+             document.getElementById("soma").innerHTML = "Voce nao tem Troco " +  somar ;
+
+        }
+        document.getElementById("calcular").addEventListener("click",troco)
+      </script>
+    
+</body>
+</html>

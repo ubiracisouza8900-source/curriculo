@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Resulrado</title>
+   <link rel="stylesheet" href="nome.js" class="js">
+    
+    
+</head>
+<body>
+    <h1>Digite Um Numero</h1>
+
+    <input type="number" id="numero" placeholder="Digite um numero">
+    
+    <button id="mostra">Reposta </button> 
+     
+    <p id="resultado"></p>
+<script>
+    function mostrar(){
+    let numero = Number(document.getElementById("numero").value);
+
+    if(numero > 0){
+
+        
+        document.getElementById("resultado").innerHTML = "Numero Positivo"
+    
+    } else if(numero < 0){
+        
+        document.getElementById("resultado").innerHTML =  "Numero Negativo"
+    }else{
+        document.getElementById("resultado").innerHTML = " Numero Zero"
+
+    }
+}
+
+document.getElementById("mostra").addEventListener("click",mostrar);
+</script>
+    
+    
+</body>
+</html>

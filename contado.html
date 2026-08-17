@@ -1,0 +1,122 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Contador</title>
+</head>
+<body>
+
+    <h1 id="contador">0</h1>
+
+    <button id="somar()">+1</button>
+    <button id="diminuir()">-1</button>
+    <button id="zera">zera</button>
+    <button id="alerta">mostra na tela</button>
+
+    <script>
+        let contador = 0;
+        const valor = document.getElementById("valor");
+
+        function atualizar(){
+            valor.textContent =contador;
+            console.log("contando agora",contador);
+            
+        }
+    document.getElementById("somar").addEventListener("click",function(){
+    contador = contador+1;
+    atualizar
+})
+       
+    </script>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Básico do básico</title>
+
+</head>
+<body>
+
+  <h1>Contador</h1>
+
+  <p>Valor: <span id="valor">0</span></p>
+
+ <div><button id="mais">+1</button>
+  <button id="menos">-1</button>
+  <button id="zerar">Zerar</button>
+  <button id="alerta">Mostrar no pop-up</button>
+</div>
+
+ 
+    <h1>mutiplicao 5</h1>
+     <button id="x5">*5</button>
+    <button id="mais10">*10</button>
+    <button id="mais15">*15</button>
+
+
+ <div>
+   
+  
+ 
+
+
+
+  <script>
+    console.log("Oi, o JS Tá aqui!!")
+
+    let contador = 0; 
+
+    const valor = document.getElementById("valor")
+
+    function atualizar(){
+      valor.textContent = contador;
+      console.log("contador agora é:", contador);
+    }
+
+
+    document.getElementById("mais").addEventListener("click", function(){
+      contador = contador + 1;
+    
+      atualizar()
+    });
+
+    document.getElementById("menos").addEventListener("click",function(){
+        contador = contador  -1;
+        atualizar()
+    });
+
+     document.getElementById("zerar").addEventListener("click",function(){
+        contador = contador =0;
+        atualizar()
+    });
+     document.getElementById("alerta").addEventListener("click",function(){
+        alert("o contado esta em: " + contador)
+        
+        atualizar()
+    })
+
+     function mutiplicacao(numero){
+        contador = contador * numero;
+        atualizar();
+    }
+    
+    document.getElementById("x5").addEventListener ("click", function(){
+      mutiplicacao(5);
+    })
+
+    document.getElementById("mais10").addEventListener("click",function(){
+      mutiplicacao(10)
+    })
+      document.getElementById("mais15").addEventListener("click",function(){
+      mutiplicacao(15)
+
+    })
+
+
+  </script>
+</body>
+</html>

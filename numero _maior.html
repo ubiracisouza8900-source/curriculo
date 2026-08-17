@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numero maior</title>
+</head>
+<body>
+    <input type="number" id="numero"  placeholder="Digite o primerio"> <br><br>
+    <input type="number" id="numero2" placeholder=" Segundo numero" > <br><br>
+
+    <button id="reposta" >Resposta</button>   
+
+    <p id="calcular"></p>
+
+    <script>
+
+       
+
+        function ver_o_Numero_maior(){
+             
+            let numeros1 = Number(document.getElementById("numero").value);
+
+            let numeros2 = Number(document.getElementById("numero2").value);
+
+            if(numeros1 > numeros2 ){
+                document.getElementById("calcular").innerHTML = "O Primeiro Numero  e esse " + numeros1 +  " maior ";
+            }else if (numeros1 < numeros2 ){
+                document.getElementById("calcular").innerHTML = "O segundo numero e esse e " + numeros2 +  " maior";
+            }else{
+                document.getElementById("calcular").innerHTML= "o numero e igual";
+            }
+
+
+
+        };
+
+        document.getElementById("reposta").addEventListener("click",function(){
+            ver_o_Numero_maior();
+
+        });
+
+    </script>
+</body>
+</html>

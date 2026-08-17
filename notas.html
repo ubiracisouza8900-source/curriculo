@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notas</title>
+</head>
+<body>
+    <h1>Digite Sua Notas</h1>
+    
+    <input type="number" id="nota1" placeholder="Primeria Nota... "><br><br>
+    <input type="number" id="nota2" placeholder="Segunda Nota" > <br><br>
+    
+    <button id="calcular">calcular</button>
+
+    <p id="resultado"></p>
+    <script>
+
+        function media(){
+
+            const nota1 = Number(document.getElementById("nota1").value);
+            const nota2 = Number(document.getElementById("nota2").value)
+
+              let resultado = (nota1 + nota2 ) / 2;
+            
+                document.getElementById("resultado").innerHTML ="sua nota e " + resultado;
+        
+    }
+        document.getElementById("calcular").addEventListener("click",media);
+
+       </script>
+</body>
+</html>
